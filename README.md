@@ -11,17 +11,21 @@ Gioco di matematica per la terza primaria, in italiano e russo. Apri **index.htm
 
 Scegli **Impara passo passo** per vedere un esempio oppure **Gioca** per allenarti. Scrivi la risposta con i tasti sullo schermo o sulla tastiera e premi Invio. Non c’è un limite di tempo.
 
-Nel primo esercizio di ogni missione singola trovi già il materiale per contare. Dal secondo puoi provare a mente e aprire **Conta con me** quando serve. Scegli come spostare decine e unità oppure premi **Mostrami i passaggi**.
+Prova a mente. Se ti serve un suggerimento, tocca **Un indizio**, poi **Conta con me**. Sposta le decine e le unità o crea file di monete. Nel gioco devi contare tu. Solo la dimostrazione svolge un esempio completo.
 
 ## La collezione
 
 Ogni sei esercizi risolti puoi schiudere un uovo, anche se usi gli aiuti o riprovi. Premi **Schiudi l’uovo** e scopri il nuovo amico. Tocca l’uovo nella barra in alto per vedere le dodici creature fantastiche, leggere le loro storie e aprire le uova pronte. Se interrompi una missione, i punti raccolti per l’uovo restano nel browser.
 
+## Acquario
+
+Tocca il pesce nella barra in alto. Le creature già nate nuotano insieme. Tocca l’acqua per chiamarle oppure scegli un animale per salutarlo. Prova **Cibo**, **Palla** e **Pausa**. Le attività nell’acquario non consumano stelle e non assegnano punti.
+
 ## Per i genitori
 
-Una stella premia il completamento, due almeno metà delle risposte al primo tentativo e tre tutte le risposte al primo tentativo. Il contatore in alto somma i migliori risultati delle quattro missioni. Toccandolo si vedono anche i risultati senza aiuto e gli esercizi da ripassare. L’apertura automatica del materiale nel primo esercizio non conta come aiuto finché non viene usato.
+Una stella premia almeno un esercizio risolto a fine giro. Per due stelle bisogna risolvere almeno metà degli esercizi al primo tentativo senza aiuti. Per tre stelle occorre riuscirci con tutti. Il contatore in alto somma i migliori risultati delle quattro missioni. Toccandolo si vedono anche i tentativi errati e gli esercizi risolti con aiuti. Questi due conteggi partono dall’aggiornamento. Ogni risposta errata conta come un tentativo e attiva un aiuto.
 
-Le risposte errate e gli esercizi svolti con aiuto vengono riproposti. Per rimuoverli dal ripasso basta risolverli al primo tentativo senza aiuti. Dopo tre errori l’esercizio mostra il risultato. Il ripasso comprende al massimo sei esercizi per volta.
+Al primo errore appare un indizio. Al secondo si apre il materiale per contare se non è già visibile. Dopo tre errori puoi lasciare l’esercizio per il ripasso senza ricevere punti per l’uovo. Il risultato non viene mostrato prima della risposta corretta. Gli esercizi sbagliati o svolti con aiuto restano nel ripasso finché non vengono risolti al primo tentativo senza aiuti. Il ripasso comprende al massimo sei esercizi per volta.
 
 La sequenza di dimostrazione, pratica guidata e lavoro autonomo segue le raccomandazioni sulla didattica esplicita e sulle rappresentazioni visive della [guida WWC per la scuola primaria](https://ies.ed.gov/ncee/wwc/PracticeGuide/26).
 
@@ -34,5 +38,9 @@ Lingua, preferenze, risultati e ripasso sono memorizzati in localStorage. La par
 ## По-русски
 
 В «Тайнах глубин» за каждые шесть решённых примеров можно открыть яйцо. Ошибки и подсказки этому не мешают. Нажмите на яйцо вверху страницы, чтобы посмотреть коллекцию. Все 12 существ и их истории вымышлены.
+
+Кнопка с рыбкой открывает аквариум. Нажмите на воду, чтобы подозвать питомцев, или на самого питомца, чтобы погладить его. Можно покормить обитателей и бросить им мяч.
+
+В тренировке сначала доступен намёк, затем схема без готовых числовых итогов. После трёх ошибок пример можно отложить без очка для яйца. За самостоятельное решение с первой попытки всех примеров раунда даются три звезды. После обновления статистика отдельно считает неверные попытки и примеры, решённые с помощью.
 
 Откройте index.html и выберите «Русский» вверху справа. Для начала вместе разберите 13 − 5. Попросите ребёнка объяснить, почему после размена десятка осталось столько же единиц. Затем дайте ему самому ввести ответ. В одном раунде шесть примеров. Чтобы вернуться к сложным примерам, нажмите на звезду вверху страницы.
